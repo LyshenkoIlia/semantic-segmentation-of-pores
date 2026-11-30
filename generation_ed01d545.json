@@ -1,0 +1,1543 @@
+{
+  "run_id": "ed01d545",
+  "seed": 42,
+  "clean_source": "generator_instance_masks",
+  "overlap_reference": "smaller_pore",
+  "max_overlap_percent": 15.0,
+  "images": [
+    {
+      "name": "ed01d545_0000",
+      "pore_count": 45,
+      "clean_component_count": 45,
+      "sample_attempts": 1,
+      "pairs": [
+        {
+          "ids": [
+            2,
+            3
+          ],
+          "intersection_pixels": 1,
+          "actual_percent": 0.6060606060606061
+        },
+        {
+          "ids": [
+            4,
+            5
+          ],
+          "intersection_pixels": 37,
+          "actual_percent": 12.091503267973856
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "intersection_pixels": 38,
+          "actual_percent": 6.822262118491921
+        },
+        {
+          "ids": [
+            11,
+            12
+          ],
+          "intersection_pixels": 15,
+          "actual_percent": 11.627906976744185
+        },
+        {
+          "ids": [
+            15,
+            16
+          ],
+          "intersection_pixels": 4,
+          "actual_percent": 2.1621621621621623
+        },
+        {
+          "ids": [
+            20,
+            21
+          ],
+          "intersection_pixels": 11,
+          "actual_percent": 10.280373831775702
+        }
+      ],
+      "actual_merged_particles_percent": 26.666666666666668,
+      "instances": [
+        {
+          "id": 1,
+          "category": "large_pores",
+          "area_pixels": 3420
+        },
+        {
+          "id": 2,
+          "category": "small_pores",
+          "area_pixels": 165
+        },
+        {
+          "id": 3,
+          "category": "large_pores",
+          "area_pixels": 2702
+        },
+        {
+          "id": 4,
+          "category": "large_pores",
+          "area_pixels": 2574
+        },
+        {
+          "id": 5,
+          "category": "small_pores",
+          "area_pixels": 306
+        },
+        {
+          "id": 6,
+          "category": "large_pores",
+          "area_pixels": 2793
+        },
+        {
+          "id": 7,
+          "category": "large_pores",
+          "area_pixels": 2657
+        },
+        {
+          "id": 8,
+          "category": "medium_pores",
+          "area_pixels": 557
+        },
+        {
+          "id": 9,
+          "category": "large_pores",
+          "area_pixels": 1492
+        },
+        {
+          "id": 10,
+          "category": "large_pores",
+          "area_pixels": 2170
+        },
+        {
+          "id": 11,
+          "category": "small_pores",
+          "area_pixels": 129
+        },
+        {
+          "id": 12,
+          "category": "large_pores",
+          "area_pixels": 1711
+        },
+        {
+          "id": 13,
+          "category": "large_pores",
+          "area_pixels": 1510
+        },
+        {
+          "id": 14,
+          "category": "large_pores",
+          "area_pixels": 1354
+        },
+        {
+          "id": 15,
+          "category": "medium_pores",
+          "area_pixels": 700
+        },
+        {
+          "id": 16,
+          "category": "small_pores",
+          "area_pixels": 185
+        },
+        {
+          "id": 17,
+          "category": "medium_pores",
+          "area_pixels": 922
+        },
+        {
+          "id": 18,
+          "category": "medium_pores",
+          "area_pixels": 947
+        },
+        {
+          "id": 19,
+          "category": "medium_pores",
+          "area_pixels": 762
+        },
+        {
+          "id": 20,
+          "category": "medium_pores",
+          "area_pixels": 454
+        },
+        {
+          "id": 21,
+          "category": "small_pores",
+          "area_pixels": 107
+        },
+        {
+          "id": 22,
+          "category": "medium_pores",
+          "area_pixels": 612
+        },
+        {
+          "id": 23,
+          "category": "medium_pores",
+          "area_pixels": 700
+        },
+        {
+          "id": 24,
+          "category": "medium_pores",
+          "area_pixels": 638
+        },
+        {
+          "id": 25,
+          "category": "small_pores",
+          "area_pixels": 569
+        },
+        {
+          "id": 26,
+          "category": "small_pores",
+          "area_pixels": 654
+        },
+        {
+          "id": 27,
+          "category": "small_pores",
+          "area_pixels": 502
+        },
+        {
+          "id": 28,
+          "category": "small_pores",
+          "area_pixels": 415
+        },
+        {
+          "id": 29,
+          "category": "small_pores",
+          "area_pixels": 416
+        },
+        {
+          "id": 30,
+          "category": "small_pores",
+          "area_pixels": 380
+        },
+        {
+          "id": 31,
+          "category": "small_pores",
+          "area_pixels": 296
+        },
+        {
+          "id": 32,
+          "category": "medium_pores",
+          "area_pixels": 333
+        },
+        {
+          "id": 33,
+          "category": "small_pores",
+          "area_pixels": 308
+        },
+        {
+          "id": 34,
+          "category": "small_pores",
+          "area_pixels": 266
+        },
+        {
+          "id": 35,
+          "category": "small_pores",
+          "area_pixels": 235
+        },
+        {
+          "id": 36,
+          "category": "small_pores",
+          "area_pixels": 233
+        },
+        {
+          "id": 37,
+          "category": "medium_pores",
+          "area_pixels": 235
+        },
+        {
+          "id": 38,
+          "category": "small_pores",
+          "area_pixels": 221
+        },
+        {
+          "id": 39,
+          "category": "small_pores",
+          "area_pixels": 215
+        },
+        {
+          "id": 40,
+          "category": "small_pores",
+          "area_pixels": 184
+        },
+        {
+          "id": 41,
+          "category": "small_pores",
+          "area_pixels": 92
+        },
+        {
+          "id": 42,
+          "category": "small_pores",
+          "area_pixels": 107
+        },
+        {
+          "id": 43,
+          "category": "small_pores",
+          "area_pixels": 89
+        },
+        {
+          "id": 44,
+          "category": "medium_pores",
+          "area_pixels": 96
+        },
+        {
+          "id": 45,
+          "category": "small_pores",
+          "area_pixels": 49
+        }
+      ]
+    },
+    {
+      "name": "ed01d545_0001",
+      "pore_count": 46,
+      "clean_component_count": 46,
+      "sample_attempts": 1,
+      "pairs": [
+        {
+          "ids": [
+            1,
+            2
+          ],
+          "intersection_pixels": 60,
+          "actual_percent": 4.8740861088545895
+        },
+        {
+          "ids": [
+            3,
+            4
+          ],
+          "intersection_pixels": 1,
+          "actual_percent": 0.17543859649122806
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "intersection_pixels": 2,
+          "actual_percent": 2.127659574468085
+        },
+        {
+          "ids": [
+            13,
+            14
+          ],
+          "intersection_pixels": 5,
+          "actual_percent": 13.513513513513514
+        },
+        {
+          "ids": [
+            16,
+            17
+          ],
+          "intersection_pixels": 30,
+          "actual_percent": 7.915567282321899
+        },
+        {
+          "ids": [
+            19,
+            20
+          ],
+          "intersection_pixels": 6,
+          "actual_percent": 11.11111111111111
+        }
+      ],
+      "actual_merged_particles_percent": 26.08695652173913,
+      "instances": [
+        {
+          "id": 1,
+          "category": "medium_pores",
+          "area_pixels": 1231
+        },
+        {
+          "id": 2,
+          "category": "large_pores",
+          "area_pixels": 3132
+        },
+        {
+          "id": 3,
+          "category": "large_pores",
+          "area_pixels": 2464
+        },
+        {
+          "id": 4,
+          "category": "medium_pores",
+          "area_pixels": 570
+        },
+        {
+          "id": 5,
+          "category": "large_pores",
+          "area_pixels": 3615
+        },
+        {
+          "id": 6,
+          "category": "large_pores",
+          "area_pixels": 3071
+        },
+        {
+          "id": 7,
+          "category": "large_pores",
+          "area_pixels": 2874
+        },
+        {
+          "id": 8,
+          "category": "large_pores",
+          "area_pixels": 2576
+        },
+        {
+          "id": 9,
+          "category": "small_pores",
+          "area_pixels": 94
+        },
+        {
+          "id": 10,
+          "category": "large_pores",
+          "area_pixels": 2583
+        },
+        {
+          "id": 11,
+          "category": "large_pores",
+          "area_pixels": 2320
+        },
+        {
+          "id": 12,
+          "category": "large_pores",
+          "area_pixels": 1507
+        },
+        {
+          "id": 13,
+          "category": "small_pores",
+          "area_pixels": 37
+        },
+        {
+          "id": 14,
+          "category": "medium_pores",
+          "area_pixels": 1425
+        },
+        {
+          "id": 15,
+          "category": "medium_pores",
+          "area_pixels": 1390
+        },
+        {
+          "id": 16,
+          "category": "small_pores",
+          "area_pixels": 379
+        },
+        {
+          "id": 17,
+          "category": "medium_pores",
+          "area_pixels": 499
+        },
+        {
+          "id": 18,
+          "category": "medium_pores",
+          "area_pixels": 851
+        },
+        {
+          "id": 19,
+          "category": "small_pores",
+          "area_pixels": 54
+        },
+        {
+          "id": 20,
+          "category": "medium_pores",
+          "area_pixels": 646
+        },
+        {
+          "id": 21,
+          "category": "medium_pores",
+          "area_pixels": 683
+        },
+        {
+          "id": 22,
+          "category": "medium_pores",
+          "area_pixels": 707
+        },
+        {
+          "id": 23,
+          "category": "medium_pores",
+          "area_pixels": 558
+        },
+        {
+          "id": 24,
+          "category": "small_pores",
+          "area_pixels": 697
+        },
+        {
+          "id": 25,
+          "category": "medium_pores",
+          "area_pixels": 637
+        },
+        {
+          "id": 26,
+          "category": "medium_pores",
+          "area_pixels": 632
+        },
+        {
+          "id": 27,
+          "category": "medium_pores",
+          "area_pixels": 606
+        },
+        {
+          "id": 28,
+          "category": "medium_pores",
+          "area_pixels": 525
+        },
+        {
+          "id": 29,
+          "category": "small_pores",
+          "area_pixels": 495
+        },
+        {
+          "id": 30,
+          "category": "medium_pores",
+          "area_pixels": 457
+        },
+        {
+          "id": 31,
+          "category": "small_pores",
+          "area_pixels": 330
+        },
+        {
+          "id": 32,
+          "category": "small_pores",
+          "area_pixels": 300
+        },
+        {
+          "id": 33,
+          "category": "small_pores",
+          "area_pixels": 272
+        },
+        {
+          "id": 34,
+          "category": "small_pores",
+          "area_pixels": 217
+        },
+        {
+          "id": 35,
+          "category": "small_pores",
+          "area_pixels": 214
+        },
+        {
+          "id": 36,
+          "category": "small_pores",
+          "area_pixels": 188
+        },
+        {
+          "id": 37,
+          "category": "small_pores",
+          "area_pixels": 155
+        },
+        {
+          "id": 38,
+          "category": "small_pores",
+          "area_pixels": 152
+        },
+        {
+          "id": 39,
+          "category": "small_pores",
+          "area_pixels": 150
+        },
+        {
+          "id": 40,
+          "category": "small_pores",
+          "area_pixels": 111
+        },
+        {
+          "id": 41,
+          "category": "small_pores",
+          "area_pixels": 115
+        },
+        {
+          "id": 42,
+          "category": "small_pores",
+          "area_pixels": 106
+        },
+        {
+          "id": 43,
+          "category": "small_pores",
+          "area_pixels": 86
+        },
+        {
+          "id": 44,
+          "category": "small_pores",
+          "area_pixels": 84
+        },
+        {
+          "id": 45,
+          "category": "small_pores",
+          "area_pixels": 78
+        },
+        {
+          "id": 46,
+          "category": "small_pores",
+          "area_pixels": 50
+        }
+      ]
+    },
+    {
+      "name": "ed01d545_0002",
+      "pore_count": 50,
+      "clean_component_count": 50,
+      "sample_attempts": 1,
+      "pairs": [
+        {
+          "ids": [
+            1,
+            2
+          ],
+          "intersection_pixels": 5,
+          "actual_percent": 1.6891891891891893
+        },
+        {
+          "ids": [
+            4,
+            5
+          ],
+          "intersection_pixels": 120,
+          "actual_percent": 12.048192771084338
+        },
+        {
+          "ids": [
+            7,
+            8
+          ],
+          "intersection_pixels": 23,
+          "actual_percent": 4.904051172707889
+        },
+        {
+          "ids": [
+            9,
+            10
+          ],
+          "intersection_pixels": 48,
+          "actual_percent": 5.047318611987381
+        },
+        {
+          "ids": [
+            15,
+            16
+          ],
+          "intersection_pixels": 1,
+          "actual_percent": 0.23923444976076555
+        },
+        {
+          "ids": [
+            22,
+            23
+          ],
+          "intersection_pixels": 2,
+          "actual_percent": 0.9478672985781991
+        },
+        {
+          "ids": [
+            24,
+            25
+          ],
+          "intersection_pixels": 13,
+          "actual_percent": 4.140127388535032
+        }
+      ],
+      "actual_merged_particles_percent": 28.0,
+      "instances": [
+        {
+          "id": 1,
+          "category": "large_pores",
+          "area_pixels": 4015
+        },
+        {
+          "id": 2,
+          "category": "medium_pores",
+          "area_pixels": 296
+        },
+        {
+          "id": 3,
+          "category": "large_pores",
+          "area_pixels": 4318
+        },
+        {
+          "id": 4,
+          "category": "medium_pores",
+          "area_pixels": 996
+        },
+        {
+          "id": 5,
+          "category": "large_pores",
+          "area_pixels": 2272
+        },
+        {
+          "id": 6,
+          "category": "large_pores",
+          "area_pixels": 2802
+        },
+        {
+          "id": 7,
+          "category": "large_pores",
+          "area_pixels": 2151
+        },
+        {
+          "id": 8,
+          "category": "medium_pores",
+          "area_pixels": 469
+        },
+        {
+          "id": 9,
+          "category": "large_pores",
+          "area_pixels": 1511
+        },
+        {
+          "id": 10,
+          "category": "medium_pores",
+          "area_pixels": 951
+        },
+        {
+          "id": 11,
+          "category": "medium_pores",
+          "area_pixels": 2351
+        },
+        {
+          "id": 12,
+          "category": "medium_pores",
+          "area_pixels": 1813
+        },
+        {
+          "id": 13,
+          "category": "large_pores",
+          "area_pixels": 1770
+        },
+        {
+          "id": 14,
+          "category": "medium_pores",
+          "area_pixels": 1404
+        },
+        {
+          "id": 15,
+          "category": "medium_pores",
+          "area_pixels": 418
+        },
+        {
+          "id": 16,
+          "category": "small_pores",
+          "area_pixels": 465
+        },
+        {
+          "id": 17,
+          "category": "medium_pores",
+          "area_pixels": 1148
+        },
+        {
+          "id": 18,
+          "category": "medium_pores",
+          "area_pixels": 1196
+        },
+        {
+          "id": 19,
+          "category": "medium_pores",
+          "area_pixels": 1000
+        },
+        {
+          "id": 20,
+          "category": "large_pores",
+          "area_pixels": 1090
+        },
+        {
+          "id": 21,
+          "category": "medium_pores",
+          "area_pixels": 936
+        },
+        {
+          "id": 22,
+          "category": "small_pores",
+          "area_pixels": 387
+        },
+        {
+          "id": 23,
+          "category": "medium_pores",
+          "area_pixels": 211
+        },
+        {
+          "id": 24,
+          "category": "small_pores",
+          "area_pixels": 318
+        },
+        {
+          "id": 25,
+          "category": "medium_pores",
+          "area_pixels": 314
+        },
+        {
+          "id": 26,
+          "category": "small_pores",
+          "area_pixels": 665
+        },
+        {
+          "id": 27,
+          "category": "small_pores",
+          "area_pixels": 626
+        },
+        {
+          "id": 28,
+          "category": "small_pores",
+          "area_pixels": 620
+        },
+        {
+          "id": 29,
+          "category": "small_pores",
+          "area_pixels": 537
+        },
+        {
+          "id": 30,
+          "category": "small_pores",
+          "area_pixels": 571
+        },
+        {
+          "id": 31,
+          "category": "medium_pores",
+          "area_pixels": 563
+        },
+        {
+          "id": 32,
+          "category": "medium_pores",
+          "area_pixels": 507
+        },
+        {
+          "id": 33,
+          "category": "small_pores",
+          "area_pixels": 419
+        },
+        {
+          "id": 34,
+          "category": "small_pores",
+          "area_pixels": 364
+        },
+        {
+          "id": 35,
+          "category": "small_pores",
+          "area_pixels": 365
+        },
+        {
+          "id": 36,
+          "category": "small_pores",
+          "area_pixels": 388
+        },
+        {
+          "id": 37,
+          "category": "small_pores",
+          "area_pixels": 253
+        },
+        {
+          "id": 38,
+          "category": "small_pores",
+          "area_pixels": 189
+        },
+        {
+          "id": 39,
+          "category": "small_pores",
+          "area_pixels": 213
+        },
+        {
+          "id": 40,
+          "category": "small_pores",
+          "area_pixels": 226
+        },
+        {
+          "id": 41,
+          "category": "small_pores",
+          "area_pixels": 182
+        },
+        {
+          "id": 42,
+          "category": "small_pores",
+          "area_pixels": 182
+        },
+        {
+          "id": 43,
+          "category": "small_pores",
+          "area_pixels": 136
+        },
+        {
+          "id": 44,
+          "category": "small_pores",
+          "area_pixels": 82
+        },
+        {
+          "id": 45,
+          "category": "small_pores",
+          "area_pixels": 75
+        },
+        {
+          "id": 46,
+          "category": "small_pores",
+          "area_pixels": 65
+        },
+        {
+          "id": 47,
+          "category": "small_pores",
+          "area_pixels": 61
+        },
+        {
+          "id": 48,
+          "category": "small_pores",
+          "area_pixels": 42
+        },
+        {
+          "id": 49,
+          "category": "small_pores",
+          "area_pixels": 39
+        },
+        {
+          "id": 50,
+          "category": "small_pores",
+          "area_pixels": 21
+        }
+      ]
+    },
+    {
+      "name": "ed01d545_0003",
+      "pore_count": 57,
+      "clean_component_count": 57,
+      "sample_attempts": 1,
+      "pairs": [
+        {
+          "ids": [
+            1,
+            2
+          ],
+          "intersection_pixels": 7,
+          "actual_percent": 4.45859872611465
+        },
+        {
+          "ids": [
+            4,
+            5
+          ],
+          "intersection_pixels": 23,
+          "actual_percent": 12.707182320441989
+        },
+        {
+          "ids": [
+            6,
+            7
+          ],
+          "intersection_pixels": 14,
+          "actual_percent": 12.844036697247706
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "intersection_pixels": 6,
+          "actual_percent": 1.7241379310344827
+        },
+        {
+          "ids": [
+            10,
+            11
+          ],
+          "intersection_pixels": 33,
+          "actual_percent": 6.991525423728813
+        },
+        {
+          "ids": [
+            12,
+            13
+          ],
+          "intersection_pixels": 31,
+          "actual_percent": 6.313645621181263
+        },
+        {
+          "ids": [
+            17,
+            18
+          ],
+          "intersection_pixels": 22,
+          "actual_percent": 8.73015873015873
+        },
+        {
+          "ids": [
+            21,
+            22
+          ],
+          "intersection_pixels": 14,
+          "actual_percent": 13.08411214953271
+        }
+      ],
+      "actual_merged_particles_percent": 28.07017543859649,
+      "instances": [
+        {
+          "id": 1,
+          "category": "large_pores",
+          "area_pixels": 3023
+        },
+        {
+          "id": 2,
+          "category": "small_pores",
+          "area_pixels": 157
+        },
+        {
+          "id": 3,
+          "category": "large_pores",
+          "area_pixels": 3339
+        },
+        {
+          "id": 4,
+          "category": "large_pores",
+          "area_pixels": 2400
+        },
+        {
+          "id": 5,
+          "category": "small_pores",
+          "area_pixels": 181
+        },
+        {
+          "id": 6,
+          "category": "small_pores",
+          "area_pixels": 109
+        },
+        {
+          "id": 7,
+          "category": "large_pores",
+          "area_pixels": 2773
+        },
+        {
+          "id": 8,
+          "category": "small_pores",
+          "area_pixels": 348
+        },
+        {
+          "id": 9,
+          "category": "medium_pores",
+          "area_pixels": 1764
+        },
+        {
+          "id": 10,
+          "category": "small_pores",
+          "area_pixels": 472
+        },
+        {
+          "id": 11,
+          "category": "medium_pores",
+          "area_pixels": 1581
+        },
+        {
+          "id": 12,
+          "category": "large_pores",
+          "area_pixels": 1592
+        },
+        {
+          "id": 13,
+          "category": "medium_pores",
+          "area_pixels": 491
+        },
+        {
+          "id": 14,
+          "category": "large_pores",
+          "area_pixels": 2514
+        },
+        {
+          "id": 15,
+          "category": "large_pores",
+          "area_pixels": 2021
+        },
+        {
+          "id": 16,
+          "category": "medium_pores",
+          "area_pixels": 1359
+        },
+        {
+          "id": 17,
+          "category": "small_pores",
+          "area_pixels": 252
+        },
+        {
+          "id": 18,
+          "category": "medium_pores",
+          "area_pixels": 994
+        },
+        {
+          "id": 19,
+          "category": "medium_pores",
+          "area_pixels": 1195
+        },
+        {
+          "id": 20,
+          "category": "large_pores",
+          "area_pixels": 1188
+        },
+        {
+          "id": 21,
+          "category": "small_pores",
+          "area_pixels": 107
+        },
+        {
+          "id": 22,
+          "category": "medium_pores",
+          "area_pixels": 1036
+        },
+        {
+          "id": 23,
+          "category": "large_pores",
+          "area_pixels": 1200
+        },
+        {
+          "id": 24,
+          "category": "medium_pores",
+          "area_pixels": 1037
+        },
+        {
+          "id": 25,
+          "category": "medium_pores",
+          "area_pixels": 1109
+        },
+        {
+          "id": 26,
+          "category": "medium_pores",
+          "area_pixels": 857
+        },
+        {
+          "id": 27,
+          "category": "medium_pores",
+          "area_pixels": 802
+        },
+        {
+          "id": 28,
+          "category": "medium_pores",
+          "area_pixels": 774
+        },
+        {
+          "id": 29,
+          "category": "large_pores",
+          "area_pixels": 809
+        },
+        {
+          "id": 30,
+          "category": "medium_pores",
+          "area_pixels": 794
+        },
+        {
+          "id": 31,
+          "category": "small_pores",
+          "area_pixels": 674
+        },
+        {
+          "id": 32,
+          "category": "medium_pores",
+          "area_pixels": 740
+        },
+        {
+          "id": 33,
+          "category": "medium_pores",
+          "area_pixels": 723
+        },
+        {
+          "id": 34,
+          "category": "small_pores",
+          "area_pixels": 566
+        },
+        {
+          "id": 35,
+          "category": "medium_pores",
+          "area_pixels": 513
+        },
+        {
+          "id": 36,
+          "category": "medium_pores",
+          "area_pixels": 530
+        },
+        {
+          "id": 37,
+          "category": "small_pores",
+          "area_pixels": 477
+        },
+        {
+          "id": 38,
+          "category": "small_pores",
+          "area_pixels": 472
+        },
+        {
+          "id": 39,
+          "category": "small_pores",
+          "area_pixels": 379
+        },
+        {
+          "id": 40,
+          "category": "small_pores",
+          "area_pixels": 385
+        },
+        {
+          "id": 41,
+          "category": "small_pores",
+          "area_pixels": 398
+        },
+        {
+          "id": 42,
+          "category": "small_pores",
+          "area_pixels": 347
+        },
+        {
+          "id": 43,
+          "category": "small_pores",
+          "area_pixels": 338
+        },
+        {
+          "id": 44,
+          "category": "small_pores",
+          "area_pixels": 326
+        },
+        {
+          "id": 45,
+          "category": "small_pores",
+          "area_pixels": 277
+        },
+        {
+          "id": 46,
+          "category": "small_pores",
+          "area_pixels": 219
+        },
+        {
+          "id": 47,
+          "category": "small_pores",
+          "area_pixels": 192
+        },
+        {
+          "id": 48,
+          "category": "small_pores",
+          "area_pixels": 196
+        },
+        {
+          "id": 49,
+          "category": "small_pores",
+          "area_pixels": 172
+        },
+        {
+          "id": 50,
+          "category": "small_pores",
+          "area_pixels": 166
+        },
+        {
+          "id": 51,
+          "category": "small_pores",
+          "area_pixels": 160
+        },
+        {
+          "id": 52,
+          "category": "small_pores",
+          "area_pixels": 130
+        },
+        {
+          "id": 53,
+          "category": "small_pores",
+          "area_pixels": 129
+        },
+        {
+          "id": 54,
+          "category": "small_pores",
+          "area_pixels": 105
+        },
+        {
+          "id": 55,
+          "category": "small_pores",
+          "area_pixels": 109
+        },
+        {
+          "id": 56,
+          "category": "small_pores",
+          "area_pixels": 69
+        },
+        {
+          "id": 57,
+          "category": "small_pores",
+          "area_pixels": 24
+        }
+      ]
+    },
+    {
+      "name": "ed01d545_0004",
+      "pore_count": 45,
+      "clean_component_count": 45,
+      "sample_attempts": 1,
+      "pairs": [
+        {
+          "ids": [
+            6,
+            7
+          ],
+          "intersection_pixels": 17,
+          "actual_percent": 5.762711864406779
+        },
+        {
+          "ids": [
+            8,
+            9
+          ],
+          "intersection_pixels": 26,
+          "actual_percent": 5.009633911368016
+        },
+        {
+          "ids": [
+            10,
+            11
+          ],
+          "intersection_pixels": 6,
+          "actual_percent": 4.838709677419355
+        },
+        {
+          "ids": [
+            13,
+            14
+          ],
+          "intersection_pixels": 1,
+          "actual_percent": 0.5780346820809249
+        },
+        {
+          "ids": [
+            16,
+            17
+          ],
+          "intersection_pixels": 31,
+          "actual_percent": 10.954063604240282
+        },
+        {
+          "ids": [
+            20,
+            21
+          ],
+          "intersection_pixels": 1,
+          "actual_percent": 2.5
+        }
+      ],
+      "actual_merged_particles_percent": 26.666666666666668,
+      "instances": [
+        {
+          "id": 1,
+          "category": "large_pores",
+          "area_pixels": 3738
+        },
+        {
+          "id": 2,
+          "category": "large_pores",
+          "area_pixels": 3070
+        },
+        {
+          "id": 3,
+          "category": "large_pores",
+          "area_pixels": 2467
+        },
+        {
+          "id": 4,
+          "category": "large_pores",
+          "area_pixels": 2568
+        },
+        {
+          "id": 5,
+          "category": "medium_pores",
+          "area_pixels": 2356
+        },
+        {
+          "id": 6,
+          "category": "small_pores",
+          "area_pixels": 295
+        },
+        {
+          "id": 7,
+          "category": "medium_pores",
+          "area_pixels": 1264
+        },
+        {
+          "id": 8,
+          "category": "medium_pores",
+          "area_pixels": 818
+        },
+        {
+          "id": 9,
+          "category": "small_pores",
+          "area_pixels": 519
+        },
+        {
+          "id": 10,
+          "category": "small_pores",
+          "area_pixels": 124
+        },
+        {
+          "id": 11,
+          "category": "medium_pores",
+          "area_pixels": 1523
+        },
+        {
+          "id": 12,
+          "category": "large_pores",
+          "area_pixels": 1642
+        },
+        {
+          "id": 13,
+          "category": "small_pores",
+          "area_pixels": 173
+        },
+        {
+          "id": 14,
+          "category": "medium_pores",
+          "area_pixels": 676
+        },
+        {
+          "id": 15,
+          "category": "medium_pores",
+          "area_pixels": 1043
+        },
+        {
+          "id": 16,
+          "category": "medium_pores",
+          "area_pixels": 582
+        },
+        {
+          "id": 17,
+          "category": "small_pores",
+          "area_pixels": 283
+        },
+        {
+          "id": 18,
+          "category": "medium_pores",
+          "area_pixels": 998
+        },
+        {
+          "id": 19,
+          "category": "medium_pores",
+          "area_pixels": 1009
+        },
+        {
+          "id": 20,
+          "category": "medium_pores",
+          "area_pixels": 698
+        },
+        {
+          "id": 21,
+          "category": "small_pores",
+          "area_pixels": 40
+        },
+        {
+          "id": 22,
+          "category": "medium_pores",
+          "area_pixels": 710
+        },
+        {
+          "id": 23,
+          "category": "medium_pores",
+          "area_pixels": 848
+        },
+        {
+          "id": 24,
+          "category": "small_pores",
+          "area_pixels": 705
+        },
+        {
+          "id": 25,
+          "category": "medium_pores",
+          "area_pixels": 704
+        },
+        {
+          "id": 26,
+          "category": "medium_pores",
+          "area_pixels": 598
+        },
+        {
+          "id": 27,
+          "category": "medium_pores",
+          "area_pixels": 568
+        },
+        {
+          "id": 28,
+          "category": "medium_pores",
+          "area_pixels": 587
+        },
+        {
+          "id": 29,
+          "category": "medium_pores",
+          "area_pixels": 559
+        },
+        {
+          "id": 30,
+          "category": "small_pores",
+          "area_pixels": 522
+        },
+        {
+          "id": 31,
+          "category": "small_pores",
+          "area_pixels": 420
+        },
+        {
+          "id": 32,
+          "category": "small_pores",
+          "area_pixels": 404
+        },
+        {
+          "id": 33,
+          "category": "medium_pores",
+          "area_pixels": 443
+        },
+        {
+          "id": 34,
+          "category": "small_pores",
+          "area_pixels": 419
+        },
+        {
+          "id": 35,
+          "category": "medium_pores",
+          "area_pixels": 368
+        },
+        {
+          "id": 36,
+          "category": "small_pores",
+          "area_pixels": 239
+        },
+        {
+          "id": 37,
+          "category": "small_pores",
+          "area_pixels": 191
+        },
+        {
+          "id": 38,
+          "category": "small_pores",
+          "area_pixels": 206
+        },
+        {
+          "id": 39,
+          "category": "small_pores",
+          "area_pixels": 104
+        },
+        {
+          "id": 40,
+          "category": "small_pores",
+          "area_pixels": 105
+        },
+        {
+          "id": 41,
+          "category": "small_pores",
+          "area_pixels": 104
+        },
+        {
+          "id": 42,
+          "category": "small_pores",
+          "area_pixels": 84
+        },
+        {
+          "id": 43,
+          "category": "small_pores",
+          "area_pixels": 52
+        },
+        {
+          "id": 44,
+          "category": "small_pores",
+          "area_pixels": 38
+        },
+        {
+          "id": 45,
+          "category": "small_pores",
+          "area_pixels": 21
+        }
+      ]
+    }
+  ]
+}

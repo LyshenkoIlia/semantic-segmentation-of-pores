@@ -1,0 +1,90 @@
+{
+  "image_settings": {
+    "width": 512,
+    "height": 512,
+    "total_images": 5
+  },
+  "pore_settings": {
+    "small_pores": {
+      "count_range": [
+        15,
+        30
+      ],
+      "radius_mean": 8,
+      "radius_std": 2,
+      "stretch_enabled": true,
+      "stretch_factor_range": [
+        1,
+        1.5
+      ],
+      "rotation_enabled": true
+    },
+    "medium_pores": {
+      "count_range": [
+        10,
+        20
+      ],
+      "radius_mean": 15,
+      "radius_std": 3,
+      "stretch_enabled": true,
+      "stretch_factor_range": [
+        1,
+        1.5
+      ],
+      "rotation_enabled": true
+    },
+    "large_pores": {
+      "count_range": [
+        5,
+        10
+      ],
+      "radius_mean": 25,
+      "radius_std": 5,
+      "stretch_enabled": true,
+      "stretch_factor_range": [
+        1,
+        1.5
+      ],
+      "rotation_enabled": true
+    }
+  },
+  "noise_settings": {
+    "min_gray_value": 100,
+    "max_gray_value": 200,
+    "noise_intensity": 0.1,
+    "pore_noise": {
+      "enabled": true,
+      "min_value": 0,
+      "max_value": 100,
+      "texture_enabled": true
+    }
+  },
+  "output_settings": {
+    "clean_dir": "./output/clean_background",
+    "noisy_dir": "./output/noisy_background",
+    "file_prefix": "pore_image",
+    "details_dir": "./output/details"
+  },
+  "random_seed": 42,
+  "overlap_settings": {
+    "enabled": true,
+    "target_area_percent": 15.0,
+    "area_reference": "smaller_pore",
+    "tolerance_percentage_points": 0.5,
+    "paired_fraction": 0.3,
+    "group_gap_pixels": 3,
+    "placement_attempts": 3000
+  },
+  "separation_settings": {
+    "enabled": true,
+    "threshold": null,
+    "methods": [
+      "watershed"
+    ],
+    "marker_prominence": 2,
+    "min_particle_area": 40,
+    "ultimate_h": 1.2,
+    "skeleton_min_thickness": 1.2,
+    "skeleton_relative_min": 0.3
+  }
+}
