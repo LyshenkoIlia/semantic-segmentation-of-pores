@@ -60,12 +60,13 @@
     }
   },
   "output_settings": {
-    "clean_dir": "./output/clean_background",
-    "noisy_dir": "./output/noisy_background",
+    "clean_dir": "./output/dataset_attn/clean",
+    "noisy_dir": "./output/dataset_attn/noisy",
     "file_prefix": "pore_image",
-    "details_dir": "./output/details"
+    "details_dir": "./output/details",
+    "attention_dir": "./output/dataset_attn/attention"
   },
-  "random_seed": 42,
+  "random_seed": 123,
   "overlap_settings": {
     "enabled": true,
     "target_area_percent": 15.0,

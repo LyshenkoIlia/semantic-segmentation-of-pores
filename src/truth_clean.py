@@ -6,7 +6,7 @@ from scipy import ndimage as ndi
 def make_clean(masks, shape, gap_pixels=1):
     masks = np.asarray(masks,dtype=bool)
     if masks.size == 0:
-        return np.full(shape,255,np.uint8),np.zeros(shape,np.int32)
+        return np.full(shape,255,np.uint8),np.zeros(shape,np.int32),np.zeros(shape,np.uint8)
     if masks.ndim != 3 or tuple(masks.shape[1:]) != tuple(shape):
         raise ValueError("Invalid instance mask dimensions")
     labels = np.zeros(shape,np.int32)
@@ -36,4 +36,5 @@ def make_clean(masks, shape, gap_pixels=1):
     _,count=ndi.label(separated>0,structure=np.ones((3,3)))
     if count != len(masks):
         raise ValueError("Some pores remain connected")
-    return np.where(separated>0,0,255).astype(np.uint8),separated
+    attention = boundary.astype(np.uint8)  # 1 where separation/gap is important
+    return np.where(separated>0,0,255).astype(np.uint8),separated,attention

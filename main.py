@@ -33,10 +33,12 @@ def main():
     output=config.get("output_settings",{})
     clean_dir=base/output.get("clean_dir","output/clean")
     noisy_dir=base/output.get("noisy_dir","output/noisy")
+    attention_dir=base/output.get("attention_dir","output/attention")
     if clean_dir.resolve()==noisy_dir.resolve():
         raise ValueError("clean_dir and noisy_dir must be different")
     clean_dir.mkdir(parents=True,exist_ok=True)
     noisy_dir.mkdir(parents=True,exist_ok=True)
+    attention_dir.mkdir(parents=True,exist_ok=True)
     settings=config.get("truth_settings",{})
     gap=int(settings.get("gap_pixels",1))
     retries=int(settings.get("max_sample_attempts",30))
@@ -54,7 +56,7 @@ def main():
                 raise RuntimeError("This update requires the previously supplied overlap generator with instance_masks, not the initial original generator.")
             masks=generator.instance_masks
             try:
-                clean,labels=make_clean(masks,merged.shape,gap)
+                clean,labels,attention=make_clean(masks,merged.shape,gap)
             except ValueError:
                 if attempt==retries-1:
                     raise
@@ -68,6 +70,8 @@ def main():
         name=f"{run_id}_{index:04d}"
         save(clean_dir/f"{name}_clean.png",clean)
         save(noisy_dir/f"{name}_noisy.png",noisy)
+        # Attention map: binary mask (0/255) where split/gap pixels require high priority.
+        save(attention_dir/f"{name}_attention.png",(attention>0).astype(np.uint8)*255)
         n=len(masks)
         report["images"].append({"name":name,"pore_count":n,"clean_component_count":n,
             "sample_attempts":attempt+1,"pairs":pairs,
@@ -76,6 +80,7 @@ def main():
         report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Clean:",clean_dir)
     print("Noisy:",noisy_dir)
+    print("Attention:",attention_dir)
     print("Report:",report_path)
 
 
